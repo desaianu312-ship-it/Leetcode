@@ -211,6 +211,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0593-valid-square](https://github.com/desaianu312-ship-it/Leetcode/tree/master/0593-valid-square) |
 | [0598-range-addition-ii](https://github.com/desaianu312-ship-it/Leetcode/tree/master/0598-range-addition-ii) |
 | [0836-rectangle-overlap](https://github.com/desaianu312-ship-it/Leetcode/tree/master/0836-rectangle-overlap) |
+| [1201-ugly-number-iii](https://github.com/desaianu312-ship-it/Leetcode/tree/master/1201-ugly-number-iii) |
 | [3360-stone-removal-game](https://github.com/desaianu312-ship-it/Leetcode/tree/master/3360-stone-removal-game) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/desaianu312-ship-it/Leetcode/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/desaianu312-ship-it/Leetcode/tree/master/3789-minimum-cost-to-acquire-required-items) |
@@ -226,6 +227,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0278-first-bad-version](https://github.com/desaianu312-ship-it/Leetcode/tree/master/0278-first-bad-version) |
 | [0374-guess-number-higher-or-lower](https://github.com/desaianu312-ship-it/Leetcode/tree/master/0374-guess-number-higher-or-lower) |
 | [0441-arranging-coins](https://github.com/desaianu312-ship-it/Leetcode/tree/master/0441-arranging-coins) |
+| [1201-ugly-number-iii](https://github.com/desaianu312-ship-it/Leetcode/tree/master/1201-ugly-number-iii) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/desaianu312-ship-it/Leetcode/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [3934-smallest-unique-subarray](https://github.com/desaianu312-ship-it/Leetcode/tree/master/3934-smallest-unique-subarray) |
 ## Bit Manipulation
@@ -565,6 +567,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/desaianu312-ship-it/Leetcode/tree/master/0258-add-digits) |
+| [1201-ugly-number-iii](https://github.com/desaianu312-ship-it/Leetcode/tree/master/1201-ugly-number-iii) |
 ## Interactive
 |  |
 | ------- |
@@ -744,6 +747,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/desaianu312-ship-it/Leetcode/tree/master/0062-unique-paths) |
+| [1201-ugly-number-iii](https://github.com/desaianu312-ship-it/Leetcode/tree/master/1201-ugly-number-iii) |
 ## Union-Find
 |  |
 | ------- |
@@ -820,10 +824,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0592-fraction-addition-and-subtraction](https://github.com/desaianu312-ship-it/Leetcode/tree/master/0592-fraction-addition-and-subtraction) |
+| [1201-ugly-number-iii](https://github.com/desaianu312-ship-it/Leetcode/tree/master/1201-ugly-number-iii) |
 ## Greatest Common Divisor
 |  |
 | ------- |
 | [0592-fraction-addition-and-subtraction](https://github.com/desaianu312-ship-it/Leetcode/tree/master/0592-fraction-addition-and-subtraction) |
+| [1201-ugly-number-iii](https://github.com/desaianu312-ship-it/Leetcode/tree/master/1201-ugly-number-iii) |
 ## Geometry
 |  |
 | ------- |
@@ -865,4 +871,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/desaianu312-ship-it/Leetcode/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/desaianu312-ship-it/Leetcode/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/desaianu312-ship-it/Leetcode/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
