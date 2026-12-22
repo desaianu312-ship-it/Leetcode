@@ -674,6 +674,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0585-investments-in-2016](https://github.com/desaianu312-ship-it/Leetcode/tree/master/0585-investments-in-2016) |
 | [0595-big-countries](https://github.com/desaianu312-ship-it/Leetcode/tree/master/0595-big-countries) |
 | [0602-friend-requests-ii-who-has-the-most-friends](https://github.com/desaianu312-ship-it/Leetcode/tree/master/0602-friend-requests-ii-who-has-the-most-friends) |
+| [1148-article-views-i](https://github.com/desaianu312-ship-it/Leetcode/tree/master/1148-article-views-i) |
 | [1251-average-selling-price](https://github.com/desaianu312-ship-it/Leetcode/tree/master/1251-average-selling-price) |
 | [1280-students-and-examinations](https://github.com/desaianu312-ship-it/Leetcode/tree/master/1280-students-and-examinations) |
 | [1321-restaurant-growth](https://github.com/desaianu312-ship-it/Leetcode/tree/master/1321-restaurant-growth) |
