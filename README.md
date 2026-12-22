@@ -687,6 +687,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1527-patients-with-a-condition](https://github.com/desaianu312-ship-it/Leetcode/tree/master/1527-patients-with-a-condition) |
 | [1581-customer-who-visited-but-did-not-make-any-transactions](https://github.com/desaianu312-ship-it/Leetcode/tree/master/1581-customer-who-visited-but-did-not-make-any-transactions) |
 | [1587-bank-account-summary-ii](https://github.com/desaianu312-ship-it/Leetcode/tree/master/1587-bank-account-summary-ii) |
+| [1683-invalid-tweets](https://github.com/desaianu312-ship-it/Leetcode/tree/master/1683-invalid-tweets) |
 | [1729-find-followers-count](https://github.com/desaianu312-ship-it/Leetcode/tree/master/1729-find-followers-count) |
 | [1731-the-number-of-employees-which-report-to-each-employee](https://github.com/desaianu312-ship-it/Leetcode/tree/master/1731-the-number-of-employees-which-report-to-each-employee) |
 | [1741-find-total-time-spent-by-each-employee](https://github.com/desaianu312-ship-it/Leetcode/tree/master/1741-find-total-time-spent-by-each-employee) |
